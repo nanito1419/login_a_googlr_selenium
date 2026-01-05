@@ -19,7 +19,7 @@ def login_google():
     except TimeoutException:#esto dice que si salta la excption xq se han pasado 3 segundos y no aparece el nik
         print('error: elemento no encontrado al sperar el tiempo')
         return "ERROR" #entoncs la var res seria =ERROR
-    e.send_keys("yova.nano@gmail.com")
+    e.send_keys("agregar correo@gmail.com")
     e.send_keys(Keys.ENTER)
     try:
         # introducimos el usuario
@@ -28,7 +28,7 @@ def login_google():
         print('error: elemento no encontrado al sperar el tiempo')
         return "ERROR" #entoncs la var res seria =ERROR
     # introducimos la contraseña
-    e.send_keys("20569118Nn")
+    e.send_keys("agregar passwoed")
     #e.send_keys(Keys.ENTER)
     #e.find_element(By.XPATH, "//span[text() = 'Siguiente']")
     e = wait.until(ec.element_to_be_clickable((By.ID, "passwordNext")))
